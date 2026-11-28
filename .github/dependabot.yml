@@ -6,6 +6,9 @@ updates:
       interval: "cron"
       cronjob: "0 0 * * 0"
     versioning-strategy: "increase-if-necessary"
+    ignore:
+      - dependency-name: "isort"
+        versions: ["<= 9.0.2"]
 
   - package-ecosystem: "gitsubmodule"
     directory: "/"
